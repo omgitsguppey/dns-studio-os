@@ -1,0 +1,14 @@
+-r requirements-dev.in
+pip
+uv
+numpy>=2.5.5
+scipy>=1.18.1
+matplotlib>=3.11.2
+scikit-learn>=1.10.0
+cadquery>=2.8.0
+build123d>=0.15.0
+vtk>=9.6.2
+ezdxf>=1.4.5
+svgwrite>=1.4.3
+svgelements>=1.9.6
+svgpathtools>=1.8.0

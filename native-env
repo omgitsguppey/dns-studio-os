@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Keep this environment independent of other projects' managed Python installations.
+set -eu
+root=$(cd "$(dirname "$(readlink -f "$0")")" && pwd)
+export VIRTUAL_ENV="$root/.venv"
+export PATH="$VIRTUAL_ENV/bin:$HOME/.local/opt/dns-runtime-0.2/bin:$HOME/.local/bin:$PATH"
+export NODE_PATH="$root/node_modules${NODE_PATH:+:$NODE_PATH}"
+export OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4
+exec "$@"
